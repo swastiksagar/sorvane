@@ -1,5 +1,8 @@
 # Sorvane SIEM — AI-Native Security Operations
 
+<img width="1731" height="800" alt="image" src="https://github.com/user-attachments/assets/7ed99364-d51e-4cc9-93ef-f465663fd13a" />
+
+
 **Sorvane SIEM** is a full-stack, AI-native Security Information and Event Management (SIEM) and XDR platform combining a calm, **Sorvane-inspired Bento UI** with **Wazuh-grade** endpoint security, File Integrity Monitoring (FIM), IT Hygiene, Threat Hunting, and private **Local Ollama AI** analysis.
 
 ---
