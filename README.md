@@ -1,4 +1,6 @@
-# Sorvane SIEM — AI-Native Security Operations
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/86a182fe-964d-42b0-b9fc-a207136395fd" />
+
+## Sorvane SIEM — AI-Native Security Operations
 
 <img width="1731" height="800" alt="image" src="https://github.com/user-attachments/assets/7ed99364-d51e-4cc9-93ef-f465663fd13a" />
 
