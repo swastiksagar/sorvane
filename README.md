@@ -1,4 +1,7 @@
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/86a182fe-964d-42b0-b9fc-a207136395fd" />
+<p align="center">
+  <img src="./logo.svg" alt="My Logo" width="150" />
+</p>
+
 
 ## Sorvane SIEM — AI-Native Security Operations
 
