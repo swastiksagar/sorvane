@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./logo.svg" alt="My Logo" width="250" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./logo_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./logo.svg" />
+    <img src="./logo.svg" alt="Logo" width="250" />
+  </picture>
 </p>
 
 
