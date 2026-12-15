@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.svg" alt="My Logo" width="150" />
+  <img src="./logo.svg" alt="My Logo" width="250" />
 </p>
 
 
